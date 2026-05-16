@@ -8,15 +8,15 @@ import MainLayout from "./layouts/MainLayout"
 
 function App() {
     return (
-        <Routes>
-            <Route path="/" element={<MainLayout/>}>
-                <Route index element={<Home/>}/>
-                <Route path="/about" element={<About/>}/>
-                <Route path="/contacs" element={<Contacts/>}/>
-                <Route path="*" element={<Page404/>}/>
-            </Route>
+        // <Routes>
+        //     <Route path="/" element={<MainLayout/>}>
+        //         <Route index element={<Home/>}/>
+        //         <Route path="/about" element={<About/>}/>
+        //         <Route path="/contacs" element={<Contacts/>}/>
+        //         <Route path="*" element={<Page404/>}/>
+        //     </Route>
             
-        </Routes>
+        // </Routes>
     )
 }
 export default App
