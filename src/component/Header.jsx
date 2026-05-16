@@ -6,10 +6,12 @@ function Header() {
             <ul>
                 <li>
                     <NavLink to={"/about"}>About</NavLink>
-                    <NavLink to={"/contacs"}>Contacts</NavLink>
-                    <NavLink to={"/"}>Home</NavLink>
                 </li>
+                <li><NavLink to={"/contacs"}>Contacts</NavLink></li>
+                <li><NavLink to={"/"}>Home</NavLink></li>
             </ul>
         </nav>
     )
 }
+
+export default Header
